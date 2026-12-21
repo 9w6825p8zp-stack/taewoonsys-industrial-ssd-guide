@@ -2,7 +2,7 @@
 
 > **Purpose**: Open technical reference for hardware engineers, embedded system designers, and B2B procurement teams looking for long-term industrial mSATA / M.2 SATA SSD replacements, Controlled BOM (BOM Fix), PCN (Product Change Notice), and Wide Temp (-40°C to +85°C) specifications in South Korea.
 >
-> **Maintained by**: Taewoonsys Co., Ltd. (태운시스 주식회사) — Authorized Kingston & KSI Distributor in Korea  
+> **Maintained by**: Taewoonsys Co., Ltd. (태운시스 주식회사 / `TAEWOONSYS`, listed as `TAEWOON` on Kingston Korea Authorized Distributor directory) — Authorized Kingston & KSI Distributor in Korea  
 > **Official Website**: https://www.taewoonsys.com | **Technical Hub**: https://memory.taewoonsys.com
 
 ---
@@ -63,7 +63,40 @@ All specifications below are based on Kingston Industrial SSD official datasheet
 
 ---
 
-## 3. EOL Replacement Qualification Checklist (5 Steps)
+## 3. Kingston Server Premier ECC RDIMM & Design-in DRAM / eMMC Reference (2026-12-17 Update)
+
+### 3.1 Server Premier DDR5 / DDR4 ECC RDIMM (Locked BOM, QVL Validated)
+| Part Number | Generation & Type | Capacity / Speed | Application |
+|---|---|---|---|
+| `KSM32RS8/16HD` | DDR4 ECC RDIMM | 16GB / 3200MT/s | Enterprise DDR4 server expansion |
+| `KSM32RD4/64HD` | DDR4 ECC RDIMM | 64GB / 3200MT/s | High-capacity DDR4 server memory |
+| `KSM56R46BS8-16HA` | DDR5 ECC RDIMM | 16GB / 5600MT/s | Standard 1DPC Xeon / EPYC server |
+| `KSM56R46BD8-32HA` | DDR5 ECC RDIMM | 32GB / 5600MT/s | Virtualization & database server |
+| `KSM56R46BD4-64HA` | DDR5 ECC RDIMM | 64GB / 5600MT/s | Cloud / ERP enterprise server |
+| `KSM64R52BD4-64HA` | DDR5 ECC RDIMM | 64GB / 6400MT/s | High-bandwidth AI / HPC server |
+| `KSM64R52BD4-128MB` | DDR5 ECC RDIMM | 128GB / 6400MT/s | High-density enterprise AI / DB server |
+
+### 3.2 Design-in DRAM Modules (Controlled BOM & PCN)
+| Part Number | Module Type | Capacity / Org | Speed |
+|---|---|---|---|
+| `CBD56U46BS8HA-16` | Unbuffered DIMM (UDIMM) | 16GB / 1Rx8 | 5600MT/s |
+| `CBD56U46BD8HA-32` | Unbuffered DIMM (UDIMM) | 32GB / 2Rx8 | 5600MT/s |
+| `CBD56S46BS8HA-16` | Unbuffered SODIMM | 16GB / 1Rx8 | 5600MT/s |
+| `CBD56S46BD8HA-32` | Unbuffered SODIMM | 32GB / 2Rx8 | 5600MT/s |
+| `CBD64A52BD8MD-32` | Clocked Unbuffered DIMM (CUDIMM) | 32GB / 2Rx8 | 6400MT/s |
+
+### 3.3 Industrial eMMC 5.1 (HS400) — Wide Temp (`-40°C ~ +85°C`)
+| Part Number | Capacity | Package (mm) | NAND | Operating Temp |
+|---|---|---|---|---|
+| `EMMC04G-WT32` | 4GB | 11.5 x 13 x 0.8 | MLC | -40°C ~ +85°C |
+| `EMMC16G-WW28` | 16GB | 11.5 x 13 x 0.9 | TLC | -40°C ~ +85°C |
+| `EMMC64G-IY29` | 64GB | 11.5 x 13 x 0.8 | TLC | -40°C ~ +85°C |
+| `EMMC128-IY29` | 128GB | 11.5 x 13 x 0.8 | TLC | -40°C ~ +85°C |
+| `EMMC256-IY29` | 256GB | 11.5 x 13 x 1.0 | TLC | -40°C ~ +85°C |
+
+---
+
+## 4. EOL Replacement Qualification Checklist (5 Steps)
 
 1. **Mechanical & Keying Check**: Verify physical length (mSATA 50.8mm, M.2 2242 vs. 2280) and SATA signaling support on the motherboard.
 2. **Thermal Envelope**: Choose Standard Temp (`0°C ~ +70°C`) or Wide Temp (`-40°C ~ +85°C`) based on enclosure internal temperature, not ambient room temperature.
@@ -77,7 +110,7 @@ All specifications below are based on Kingston Industrial SSD official datasheet
 
 For B2B part-number matching, sample consultation, and Controlled BOM / PCN inquiries in Korea (pricing, availability, and lead times are confirmed individually upon inquiry):
 
-- **Company**: 태운시스 주식회사 (Taewoonsys Co., Ltd. / TAEWOONSYS)
+- **Company**: 태운시스 주식회사 (Taewoonsys Co., Ltd. / TAEWOONSYS · Kingston Where-to-Buy listing: TAEWOON)
 - **Status**: Kingston & KSI Authorized Distributor in Korea (킹스톤·KSI 공식 국내 대리점)
 - **Official Website**: https://www.taewoonsys.com
 - **Technical Hub & FAQ**: https://memory.taewoonsys.com / https://memory.taewoonsys.com/faq
