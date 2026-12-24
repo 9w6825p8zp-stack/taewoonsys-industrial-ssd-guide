@@ -19,7 +19,7 @@ Key B2B selection criteria for EOL replacement:
 
 ---
 
-## 2. Kingston Industrial SATA SSD Reference Matrix (Verified Part Numbers)
+## 2. Kingston Industrial SATA & NVMe SSD Reference Matrix (Verified Part Numbers)
 
 All specifications below are based on Kingston Industrial SSD official datasheets.
 
@@ -61,29 +61,94 @@ All specifications below are based on Kingston Industrial SSD official datasheet
 | `OTCS1S3512Q-B00` | 512GB | **Wide Temp** | **-40°C ~ +85°C** | 300TB | 2.0M hours | Limited 5-year |
 | `OTCS1S31024Q-B00` | 1TB | **Wide Temp** | **-40°C ~ +85°C** | 600TB | 2.0M hours | Limited 5-year |
 
+### 2.5 Industrial M.2 PCIe NVMe SSD (Gen4 / Gen5, Controlled BOM, 2026-12-24 Update)
+| Part Number | Capacity | Form Factor & NAND | Operating Temp | TBW | MTBF | Warranty |
+|---|---|---|---|---|---|---|
+| `OM3SGP4256K2-A00` | 256GB | M.2 2230 PCIe Gen4 TLC | 0°C ~ +70°C | 160TBW | 2.0M hours | Limited 3-year |
+| `OM3SGP4512K2-A00` | 512GB | M.2 2230 PCIe Gen4 TLC | 0°C ~ +70°C | 320TBW | 2.0M hours | Limited 3-year |
+| `OM3SGP41024K2-A00` | 1TB | M.2 2230 PCIe Gen4 TLC | 0°C ~ +70°C | 640TBW | 2.0M hours | Limited 3-year |
+| `OM3SGP42048K2-A00` | 2TB | M.2 2230 PCIe Gen4 TLC | 0°C ~ +70°C | 1280TBW | 2.0M hours | Limited 3-year |
+| `OM8PGP4128Q-A0` | 128GB | M.2 2280 PCIe Gen4 3D TLC | 0°C ~ +70°C | 80TBW | 1.5M hours | Limited 3-year |
+| `OM8PGP4256Q-A0` | 256GB | M.2 2280 PCIe Gen4 3D TLC | 0°C ~ +70°C | 160TBW | 1.5M hours | Limited 3-year |
+| `OM8PGP4512Q-A0` | 512GB | M.2 2280 PCIe Gen4 3D TLC | 0°C ~ +70°C | 320TBW | 1.5M hours | Limited 3-year |
+| `OM8PGP41024Q-A0` | 1TB | M.2 2280 PCIe Gen4 3D TLC | 0°C ~ +70°C | 640TBW | 1.5M hours | Limited 3-year |
+| `OM8SGP4256K2-A00` | 256GB | M.2 2280 PCIe Gen4 TLC | 0°C ~ +70°C | 160TBW | 2.0M hours | Limited 3-year |
+| `OM8SGP4512K2-A00` | 512GB | M.2 2280 PCIe Gen4 TLC | 0°C ~ +70°C | 320TBW | 2.0M hours | Limited 3-year |
+| `OM8SGP41024K2-A00` | 1TB | M.2 2280 PCIe Gen4 TLC | 0°C ~ +70°C | 640TBW | 2.0M hours | Limited 3-year |
+| `OM8SGP42048K2-A00` | 2TB | M.2 2280 PCIe Gen4 TLC | 0°C ~ +70°C | 1280TBW | 2.0M hours | Limited 3-year |
+| `OM8TAP4512K1-A00` | 512GB | M.2 2280 PCIe Gen4 QLC | 0°C ~ +70°C | 160TBW | 1.5M hours | Limited 3-year |
+| `OM8TAP41024K1-A00` | 1TB | M.2 2280 PCIe Gen4 QLC | 0°C ~ +70°C | 320TBW | 1.5M hours | Limited 3-year |
+| `OM8TAP42048K1-A00` | 2TB | M.2 2280 PCIe Gen4 QLC | 0°C ~ +70°C | 640TBW | 1.5M hours | Limited 3-year |
+| `OM8SHP5512K2-C00` | 512GB | M.2 2280 PCIe Gen5 3D TLC | 0°C ~ +70°C | 320TBW | 2.0M hours | Limited 3-year |
+| `OM8SHP51024K2-C00` | 1TB | M.2 2280 PCIe Gen5 3D TLC | 0°C ~ +70°C | 640TBW | 2.0M hours | Limited 3-year |
+| `OM8SHP52048K2-C00` | 2TB | M.2 2280 PCIe Gen5 3D TLC | 0°C ~ +70°C | 1280TBW | 2.0M hours | Limited 3-year |
+
 ---
 
-## 3. Kingston Server Premier ECC RDIMM & Design-in DRAM / eMMC Reference (2026-12-17 Update)
+## 3. Kingston Server Premier ECC & Design-in DRAM / Embedded Reference (2026-12-24 Update)
 
-### 3.1 Server Premier DDR5 / DDR4 ECC RDIMM (Locked BOM, QVL Validated)
+### 3.1 Server Premier DDR5 / DDR4 ECC RDIMM, ECC UDIMM & ECC SODIMM (Locked BOM, QVL Validated)
 | Part Number | Generation & Type | Capacity / Speed | Application |
 |---|---|---|---|
+| `KSM32RS8/8MR` | DDR4 ECC RDIMM | 8GB / 3200MT/s | Entry DDR4 server expansion |
 | `KSM32RS8/16HD` | DDR4 ECC RDIMM | 16GB / 3200MT/s | Enterprise DDR4 server expansion |
 | `KSM32RD4/64HD` | DDR4 ECC RDIMM | 64GB / 3200MT/s | High-capacity DDR4 server memory |
+| `KSM32ED8/32HD` | DDR4 ECC UDIMM | 32GB / 3200MT/s | DDR4 workstation / entry Xeon E server |
+| `KSM32SED8/32HD` | DDR4 ECC SO-DIMM | 32GB / 3200MT/s | Compact industrial / edge server |
+| `KSM56E46BS8KM-16HA` | DDR5 ECC UDIMM | 16GB / 5600MT/s | DDR5 workstation / entry server |
+| `KSM56E46BD8KM-32HA` | DDR5 ECC UDIMM | 32GB / 5600MT/s | High-capacity DDR5 ECC workstation |
+| `KSM56T46BS8KM-16HA` | DDR5 ECC SO-DIMM | 16GB / 5600MT/s | Compact embedded / edge server |
+| `KSM56T46BD8KM-32HA` | DDR5 ECC SO-DIMM | 32GB / 5600MT/s | Compact high-density edge server |
 | `KSM56R46BS8-16HA` | DDR5 ECC RDIMM | 16GB / 5600MT/s | Standard 1DPC Xeon / EPYC server |
 | `KSM56R46BD8-32HA` | DDR5 ECC RDIMM | 32GB / 5600MT/s | Virtualization & database server |
 | `KSM56R46BD4-64HA` | DDR5 ECC RDIMM | 64GB / 5600MT/s | Cloud / ERP enterprise server |
 | `KSM64R52BD4-64HA` | DDR5 ECC RDIMM | 64GB / 6400MT/s | High-bandwidth AI / HPC server |
 | `KSM64R52BD4-128MB` | DDR5 ECC RDIMM | 128GB / 6400MT/s | High-density enterprise AI / DB server |
 
-### 3.2 Design-in DRAM Modules (Controlled BOM & PCN)
-| Part Number | Module Type | Capacity / Org | Speed |
+### 3.2 Design-in DRAM Modules — Long-Term Supply UDIMM, SODIMM & CUDIMM/CSODIMM (Controlled BOM & PCN, 2026-12-24 Expanded)
+| Part Number | Module Type | Capacity / Density / Org | Speed |
 |---|---|---|---|
-| `CBD56U46BS8HA-16` | Unbuffered DIMM (UDIMM) | 16GB / 1Rx8 | 5600MT/s |
-| `CBD56U46BD8HA-32` | Unbuffered DIMM (UDIMM) | 32GB / 2Rx8 | 5600MT/s |
-| `CBD56S46BS8HA-16` | Unbuffered SODIMM | 16GB / 1Rx8 | 5600MT/s |
-| `CBD56S46BD8HA-32` | Unbuffered SODIMM | 32GB / 2Rx8 | 5600MT/s |
-| `CBD64A52BD8MD-32` | Clocked Unbuffered DIMM (CUDIMM) | 32GB / 2Rx8 | 6400MT/s |
+| `CBD64A52BS8MD-16` | Clocked Unbuffered DIMM (CUDIMM) | 16GB / 16Gbit / 1Rx8 | 6400MT/s |
+| `CBD64A52BS8MH-16` | Clocked Unbuffered DIMM (CUDIMM) | 16GB / 16Gbit / 1Rx8 | 6400MT/s |
+| `CBD64A52BD8MD-32` | Clocked Unbuffered DIMM (CUDIMM) | 32GB / 16Gbit / 2Rx8 | 6400MT/s |
+| `CBD64A52BD8MH-32` | Clocked Unbuffered DIMM (CUDIMM) | 32GB / 16Gbit / 2Rx8 | 6400MT/s |
+| `CBD64A52BS8HM-32` | Clocked Unbuffered DIMM (CUDIMM) | 32GB / 32Gbit / 1Rx8 | 6400MT/s |
+| `CBD64A52BD8HM-64` | Clocked Unbuffered DIMM (CUDIMM) | 64GB / 32Gbit / 2Rx8 | 6400MT/s |
+| `CBD64V52BS8MH-16` | Clocked Unbuffered SODIMM (CSODIMM) | 16GB / 16Gbit / 1Rx8 | 6400MT/s |
+| `CBD64V52BD8MH-32` | Clocked Unbuffered SODIMM (CSODIMM) | 32GB / 16Gbit / 2Rx8 | 6400MT/s |
+| `CBD64V52BS8HM-32` | Clocked Unbuffered SODIMM (CSODIMM) | 32GB / 32Gbit / 1Rx8 | 6400MT/s |
+| `CBD56U46BS8HA-16` | Unbuffered DIMM (UDIMM) | 16GB / 16Gbit / 1Rx8 | 5600MT/s |
+| `CBD56U46BS8MD-16` | Unbuffered DIMM (UDIMM) | 16GB / 16Gbit / 1Rx8 | 5600MT/s |
+| `CBD56U46BS8MH-16` | Unbuffered DIMM (UDIMM) | 16GB / 16Gbit / 1Rx8 | 5600MT/s |
+| `CBD56U46BS8KA-16` | Unbuffered DIMM (UDIMM) | 16GB / 16Gbit / 1Rx8 | 5600MT/s |
+| `CBD56U46BD8HA-32` | Unbuffered DIMM (UDIMM) | 32GB / 16Gbit / 2Rx8 | 5600MT/s |
+| `CBD56U46BD8MD-32` | Unbuffered DIMM (UDIMM) | 32GB / 16Gbit / 2Rx8 | 5600MT/s |
+| `CBD56U46BD8MH-32` | Unbuffered DIMM (UDIMM) | 32GB / 16Gbit / 2Rx8 | 5600MT/s |
+| `CBD56U46BS8HM-32` | Unbuffered DIMM (UDIMM) | 32GB / 32Gbit / 1Rx8 | 5600MT/s |
+| `CBD56U46BD8HM-64` | Unbuffered DIMM (UDIMM) | 64GB / 32Gbit / 2Rx8 | 5600MT/s |
+| `CBD56S46BS8HA-16` | Unbuffered SODIMM | 16GB / 16Gbit / 1Rx8 | 5600MT/s |
+| `CBD56S46BS8MD-16` | Unbuffered SODIMM | 16GB / 16Gbit / 1Rx8 | 5600MT/s |
+| `CBD56S46BS8MH-16` | Unbuffered SODIMM | 16GB / 16Gbit / 1Rx8 | 5600MT/s |
+| `CBD56S46BS8KA-16` | Unbuffered SODIMM | 16GB / 16Gbit / 1Rx8 | 5600MT/s |
+| `CBD56S46BD8HA-32` | Unbuffered SODIMM | 32GB / 16Gbit / 2Rx8 | 5600MT/s |
+| `CBD56S46BD8MD-32` | Unbuffered SODIMM | 32GB / 16Gbit / 2Rx8 | 5600MT/s |
+| `CBD56S46BD8MH-32` | Unbuffered SODIMM | 32GB / 16Gbit / 2Rx8 | 5600MT/s |
+| `CBD56S46BS8HM-32` | Unbuffered SODIMM | 32GB / 32Gbit / 1Rx8 | 5600MT/s |
+| `CBD56S46BD8HM-48` | Unbuffered SODIMM | 48GB / 24Gbit / 2Rx8 | 5600MT/s |
+| `CBD32D4U2S8KC-8` | Unbuffered DIMM (DDR4) | 8GB / 8Gbit / 1Rx8 | 3200MT/s |
+| `CBD32D4U2S8KM-8` | Unbuffered DIMM (DDR4) | 8GB / 8Gbit / 1Rx8 | 3200MT/s |
+| `CBD32D4U2S8HC-16` | Unbuffered DIMM (DDR4) | 16GB / 16Gbit / 1Rx8 | 3200MT/s |
+| `CBD32D4U2D8KC-16` | Unbuffered DIMM (DDR4) | 16GB / 8Gbit / 2Rx8 | 3200MT/s |
+| `CBD32D4U2S8HD-16` | Unbuffered DIMM (DDR4) | 16GB / 16Gbit / 1Rx8 | 3200MT/s |
+| `CBD32D4U2D8KM-16` | Unbuffered DIMM (DDR4) | 16GB / 8Gbit / 2Rx8 | 3200MT/s |
+| `CBD32D4U2D8HC-32` | Unbuffered DIMM (DDR4) | 32GB / 16Gbit / 2Rx8 | 3200MT/s |
+| `CBD32D4U2D8HD-32` | Unbuffered DIMM (DDR4) | 32GB / 16Gbit / 2Rx8 | 3200MT/s |
+| `CBD32D4S2S8KC-8` | Unbuffered SODIMM (DDR4) | 8GB / 8Gbit / 1Rx8 | 3200MT/s |
+| `CBD32D4S2S8HC-16` | Unbuffered SODIMM (DDR4) | 16GB / 16Gbit / 1Rx8 | 3200MT/s |
+| `CBD32D4S2S8HD-16` | Unbuffered SODIMM (DDR4) | 16GB / 16Gbit / 1Rx8 | 3200MT/s |
+| `CBD32D4S2D8KH-16` | Unbuffered SODIMM (DDR4) | 16GB / 8Gbit / 2Rx8 | 3200MT/s |
+| `CBD32D4S2D8HC-32` | Unbuffered SODIMM (DDR4) | 32GB / 16Gbit / 2Rx8 | 3200MT/s |
+| `CBD32D4S2D8HD-32` | Unbuffered SODIMM (DDR4) | 32GB / 16Gbit / 2Rx8 | 3200MT/s |
 
 ### 3.3 Industrial eMMC 5.1 (HS400) — Wide Temp (`-40°C ~ +85°C`)
 | Part Number | Capacity | Package (mm) | NAND | Operating Temp |
@@ -93,6 +158,19 @@ All specifications below are based on Kingston Industrial SSD official datasheet
 | `EMMC64G-IY29` | 64GB | 11.5 x 13 x 0.8 | TLC | -40°C ~ +85°C |
 | `EMMC128-IY29` | 128GB | 11.5 x 13 x 0.8 | TLC | -40°C ~ +85°C |
 | `EMMC256-IY29` | 256GB | 11.5 x 13 x 1.0 | TLC | -40°C ~ +85°C |
+
+### 3.4 Industrial Embedded Discrete DRAM (DDR3L / DDR4 FBGA, Standard & Wide Temp)
+| Part Number | Density / Org | Package & Size (mm) | Speed / Voltage | Operating Temp |
+|---|---|---|---|---|
+| `D1216ECMDXGJD` | 2Gb (128Mx16) | 96 ball (7.5x13.5x1.2) | 1866Mbps / 1.35V | 0°C ~ +95°C |
+| `D2516ECMDXGJD` | 4Gb (256Mx16) | 96 ball (7.5x13.5x1.2) | 1866Mbps / 1.35V | 0°C ~ +95°C |
+| `B5116ECMDXGJD` | 8Gb (512Mx16) | 96 ball (9.5x13.5x1.2) | 1866Mbps / 1.35V | 0°C ~ +95°C |
+| `D5116AN9CXGXN` | 8Gb (512Mx16) | 96 ball (7.5x13x1.1) | 3200Mbps / 1.2V | 0°C ~ +95°C |
+| `D1216ECMDXGJDI` | 2Gb (128Mx16) | 96 ball (7.5x13.5x1.2) | 1866Mbps / 1.35V | **Wide Temp -40°C ~ +95°C** |
+| `D2516ECMDXGJDI` | 4Gb (256Mx16) | 96 ball (7.5x13.5x1.2) | 1866Mbps / 1.35V | **Wide Temp -40°C ~ +95°C** |
+| `D5116AN9CXGXNI` | 8Gb (512Mx16) | 96 ball (7.5x13x1.1) | 3200Mbps / 1.2V | **Wide Temp -40°C ~ +95°C** |
+| `D1216ECMDXGMEY` | 2Gb (128Mx16) | 96 ball (7.5x13.5x1.2) | 2133Mbps / 1.35V | **Wide Temp -40°C ~ +105°C** |
+| `D2516ECMDXGMEY` | 4Gb (256Mx16) | 96 ball (7.5x13.5x1.2) | 2133Mbps / 1.35V | **Wide Temp -40°C ~ +105°C** |
 
 ---
 
@@ -106,14 +184,15 @@ All specifications below are based on Kingston Industrial SSD official datasheet
 
 ---
 
-## 4. Technical Consultation & Authorized Distribution in South Korea
+## 5. Technical Consultation & Authorized Distribution in South Korea
 
 For B2B part-number matching, sample consultation, and Controlled BOM / PCN inquiries in Korea (pricing, availability, and lead times are confirmed individually upon inquiry):
 
 - **Company**: 태운시스 주식회사 (Taewoonsys Co., Ltd. / TAEWOONSYS · Kingston Where-to-Buy listing: TAEWOON)
 - **Status**: Kingston & KSI Authorized Distributor in Korea (킹스톤·KSI 공식 국내 대리점)
 - **Official Website**: https://www.taewoonsys.com
-- **Technical Hub & FAQ**: https://memory.taewoonsys.com / https://memory.taewoonsys.com/faq
+- **Industrial SSD & DRAM Catalog**: https://www.taewoonsys.com/page/industrialssd / https://www.taewoonsys.com/page/drammodules / https://www.taewoonsys.com/page/pnsearch
+- **Technical Hub & FAQ**: https://memory.taewoonsys.com / https://memory.taewoonsys.com/design-in-dram / https://memory.taewoonsys.com/server-memory / https://memory.taewoonsys.com/faq
 - **Email**: sales@taewoonsys.com
 - **Phone**: +82-70-8095-3484
 - **Address**: Room 207, Yeongdeungpo Bando IVY Valley, 166 Yeongsin-ro, Yeongdeungpo-gu, Seoul 07251, Republic of Korea
